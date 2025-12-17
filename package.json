@@ -25,6 +25,14 @@
       "description": "",
       "mode": "no-view"
     }
+      ,
+    {
+      "name": "bring-back-stuff",
+      "title": "Bring back stuff",
+      "subtitle": "Reverse Hide everything",
+      "description": "",
+      "mode": "no-view"
+    }
       ],
   "dependencies": {
     "@raycast/api": "^1.103.10",
