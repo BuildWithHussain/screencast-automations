@@ -1,4 +1,5 @@
 import { runAppleScript } from "@raycast/utils";
+import setRecordingBackground from "./set-recording-background";
 
 export default async () => {
   await runAppleScript(`
@@ -13,4 +14,6 @@ export default async () => {
         do shell script "defaults write com.apple.dock autohide-delay -float 100 && killall Dock"
     end tell
   `);
+
+  await setRecordingBackground();
 };

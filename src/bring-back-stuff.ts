@@ -9,6 +9,10 @@ export default async () => {
      	tell dock preferences to set autohide to false
      	-- Show the icons
      	do shell script "defaults delete com.apple.finder CreateDesktop; killall Finder"
+      tell desktop 1
+     	    -- Set the desktop to cool bg
+      		set picture to "/Users/bwhstudios/Documents/Screencasting/cube_mono.heic"
+     	end tell
     end tell
   `);
 };

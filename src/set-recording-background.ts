@@ -1,6 +1,6 @@
 import { runAppleScript } from "@raycast/utils";
 
-export default async function main() {
+export default async function setRecordingBackground() {
   await runAppleScript(`
     tell application "System Events"
      	tell desktop 1
